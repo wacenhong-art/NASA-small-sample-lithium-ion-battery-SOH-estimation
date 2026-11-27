@@ -1,0 +1,22 @@
+[
+  {
+    "file": "MinMaxScale.m",
+    "sha256": "9878a7e390c4f02aa5e2312615d9fd55dd478978aff606ebfef62e927db1d6f6"
+  },
+  {
+    "file": "ScriptForCreatingMLModels.m",
+    "sha256": "e50d5e54bd122b69fb591b274016afc974e0654aa97c581229da36314da666d0"
+  },
+  {
+    "file": "ScriptForRelationshipsAcrossDifferentTimescales.m",
+    "sha256": "f9bb5082df084cf4c8e7a8385c56e23e3f063b1fb1619649ae953688d243ddee"
+  },
+  {
+    "file": "ScriptForTablesAndFigures.m",
+    "sha256": "34a3b7dd07d7c3ab7bfaa54bf58d6f4b2c96c6b4b6e8f53c8b89949642bac44d"
+  },
+  {
+    "file": "Unscale.m",
+    "sha256": "820445ad52692187b4fa622a25e453452bdde466d4e930b4111d3de6fdfb38e7"
+  }
+]

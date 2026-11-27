@@ -1,0 +1,772 @@
+{
+  "repository": "https://github.com/huashiyiqike/LSTM-MATLAB",
+  "commit": "2c3f7af2917d610a3dc920aa7e561238f360c1ef",
+  "retrieved": "2026-11-26",
+  "archive_url": "https://codeload.github.com/huashiyiqike/LSTM-MATLAB/zip/2c3f7af2917d610a3dc920aa7e561238f360c1ef",
+  "excluded": [
+    ".svn metadata",
+    "editor backup files ending ~"
+  ],
+  "files": [
+    {
+      "path": "Main.m",
+      "bytes": 6659,
+      "sha256": "e1b39a67e4dd09bc75f60262b87a0ab5f1eb6d36948bea381e242371ea8741a2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1295,
+      "sha256": "3614e16efdc447dec0eec7a27fc5dc49fdcf12c4c0dd7c0570b03da315c255cd"
+    },
+    {
+      "path": "aStart.m",
+      "bytes": 1053,
+      "sha256": "1129dafe1774e00638dcf7a62f9c0c3f66a2e5d81ba00cdc80aedd02e6063320"
+    },
+    {
+      "path": "batch_cell_lstm.m",
+      "bytes": 8858,
+      "sha256": "4b26b374c346921ed27b4a8ad433d59a86c665435e3e0027100f479d46972f72"
+    },
+    {
+      "path": "batch_equal_nomask_lstm.m",
+      "bytes": 8905,
+      "sha256": "fcf3249a6478d9d22117dfd5b550575652a3b6505aa14642f7bc267570401dc2"
+    },
+    {
+      "path": "clientLoadDataMinibatchNomask_ref.m",
+      "bytes": 1229,
+      "sha256": "c270256e2a89dad0041aec51692ed2fd894dffe9ceaa29d3a413eba91f583694"
+    },
+    {
+      "path": "data/genadding.m",
+      "bytes": 2527,
+      "sha256": "3dfc5e6368f90b661df122351ac989ebee3628468d8bf7613c60ee402202aa63"
+    },
+    {
+      "path": "dependence/computeNumericalGradient.m",
+      "bytes": 1171,
+      "sha256": "5c6b5b3c81a2bd6b127b53e3b49b946965133163d604cac77909913103b6e2fd"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Server/Server.m",
+      "bytes": 7443,
+      "sha256": "d42301751580ce405abded36bb8649a779400682bb6b1c23ff759c9e819377e4"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Server/emulateSlaveProcessRequest.m",
+      "bytes": 982,
+      "sha256": "e32374c563be0fc2215d7e279e2aca23b8a16fffb4323a17fa4521b60d4b4151"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Server/getReply.m",
+      "bytes": 1090,
+      "sha256": "bbdbc68b2fd7c316ea4309256c385c0253966a9b5e7dcad814a6e5030ff87970"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Server/rpc.m",
+      "bytes": 3504,
+      "sha256": "c2e6347513d13ed1ece3dcdbc1a598effc6d5876cab716d2117a39d84182deca"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Server/rpcsum.m",
+      "bytes": 560,
+      "sha256": "0ca418d46adcac73b2af7625c8ac523c1d73c5742d062989b160bb9fea8ed7fe"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Server/sendRequest.m",
+      "bytes": 672,
+      "sha256": "6d1cf72478846917df8210893a2951ad20ae4f1b75dd99ca2710eb4d458432db"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Slave/Slave.m",
+      "bytes": 1372,
+      "sha256": "e5d95685e8b7a254b2bbbe874fdda341adbcdee49bb14806334138720e0e412e"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Slave/getRequest.m",
+      "bytes": 488,
+      "sha256": "305bf15ceacb3e29dccd6c3b6b9d141d3dac092f1719389ab93bb56d8e417e8a"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Slave/hook.m",
+      "bytes": 1213,
+      "sha256": "23a16d89f5dfb7203fe1795ba670fa5a81975dc6d95cdfa7cbb2c40dcfce8dc7"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Slave/processRequest.m",
+      "bytes": 2284,
+      "sha256": "268d58372d3bf11e7bbe1c681b1f0d880e1cb6a61c81ca0eeb4841bd1e8308e8"
+    },
+    {
+      "path": "dependence/matlabserver_r1/@Slave/sendReply.m",
+      "bytes": 284,
+      "sha256": "b0ba5477c355876a0412f4d631f6e34b85ee2095e62358d662771306787bf66c"
+    },
+    {
+      "path": "dependence/matlabserver_r1/README",
+      "bytes": 17874,
+      "sha256": "9b73fc5ea3fb9c57007cb0a551446b4782e3424716f7f0a2e04a90110bf7cbfa"
+    },
+    {
+      "path": "dependence/matlabserver_r1/addpath_tica.m",
+      "bytes": 749,
+      "sha256": "d7932de99cfb9ab4d5cc517f391fb0050ad0f6771ae32f182d42a9a90036572b"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/slaveLoadCifar.m",
+      "bytes": 1846,
+      "sha256": "41a7c06114ff1d7c690a92354f92f81e7ba060344b113b3c74da514c26ebf35e"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/slaveLoadTinyBatch.m",
+      "bytes": 260,
+      "sha256": "08ccb433732261ad9dd3a0a8db0843a53156cc38835be9e1af81cc6e2d27e262"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/README.txt",
+      "bytes": 5682,
+      "sha256": "2dc37cc2bcc3f5743b447ab74387d19f5d3d31c24103c2e63bebd27144c856a4"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/annotations.txt",
+      "bytes": 450593,
+      "sha256": "2ad81867aa78f28bf788568af92510a1262bb319f522643b9b1a152ae8eae35a"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/compute_hash_function.m",
+      "bytes": 273,
+      "sha256": "8a517987c0dc97c6efe587175318ac948425e0f813ba16b9d5a909e867fad03f"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/fast_str2num.m",
+      "bytes": 128,
+      "sha256": "f97cf84776c77c7f91939f6042e10bc3917edebbb0e60838aa8618719bbad5c3"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/loadGroundTruth.m",
+      "bytes": 397,
+      "sha256": "3a7ee7d43d1b17da7d5f689a14227f0a0b6bb14d5754b161f895eaf1c718e3a8"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/loadTinyImages.m",
+      "bytes": 958,
+      "sha256": "8cad41853f47d8d45512d773d7aa48b2259cd51ef4d8b7937a33cb35253cb0e4"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/read_tiny_big_binary.m",
+      "bytes": 3578,
+      "sha256": "29342ba821159f3cae31de9558e773b22e0d4466dfd9896a78c4a8376c662fb7"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/read_tiny_big_metadata.m",
+      "bytes": 5760,
+      "sha256": "4a8dc31ac2a9310c70c54e9a29304deed9773a1176a8bc63e85b64b9d0850362"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/read_tiny_binary_big_core.c",
+      "bytes": 2900,
+      "sha256": "db220370e8a4b7e8d895e1e5d4cdcc386ce3e9f646d24be8366414e61e120e59"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/read_tiny_binary_gist_core.c",
+      "bytes": 2868,
+      "sha256": "b601db75980bf3817253e67c81f9f4d78d300a777b5c17461ec38e3eefc42f16"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/read_tiny_gist_binary.m",
+      "bytes": 3272,
+      "sha256": "45aef32ddb6751243d5a85b4c3027a2d675d4980f6e055af0c00884c28746b10"
+    },
+    {
+      "path": "dependence/matlabserver_r1/dataloader/tiny/read_tiny_metadata_big_core.c",
+      "bytes": 5575,
+      "sha256": "c1d7ed8b12b8f02b5b77973056aecb2bac9ca33899cf42babb285fef66f926d0"
+    },
+    {
+      "path": "dependence/matlabserver_r1/java2matlab.m",
+      "bytes": 1937,
+      "sha256": "ac583eeb5f7d3ee742369d97fcdbed1bb89da7bb47bd602a89aed20417181061"
+    },
+    {
+      "path": "dependence/matlabserver_r1/matlab2java.m",
+      "bytes": 1724,
+      "sha256": "d8dc4bbafba4b612739708e874d70af0fe83e73cb74ed6de7560e1626ece7974"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/ArmijoBacktrack.m",
+      "bytes": 3204,
+      "sha256": "5116317a89ae8d397bf450d0951a973805e009a6efaf989a12aded9ba5ae77c0"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/WolfeLineSearch.m",
+      "bytes": 11395,
+      "sha256": "12b78bdd056c89219d2114312c85721682d936e025d7c1ad53b60a0c65977ef8"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/autoGrad.m",
+      "bytes": 807,
+      "sha256": "f8fbb8d02844e15b12d6e674cb868df89c610875a67cf969fb4191898172b30a"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/autoHess.m",
+      "bytes": 901,
+      "sha256": "8e7527c1a50a513f0feae20917e3f757daeafddf6823f6dc6ceb1f58e6722f5a"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/autoHv.m",
+      "bytes": 317,
+      "sha256": "74d1c6b78a380a3b8145aebe4a9f4310586ab6b60c8a3b4606a566120289c5b0"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/autoTensor.m",
+      "bytes": 870,
+      "sha256": "221aa85407069e69303049edbf7369bba46a214227b05af235942257509defcf"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/callOutput.m",
+      "bytes": 378,
+      "sha256": "d515fbafbe52d5250067e3bcf9478f7f1a69d49f5b34a52bc27a3786b143d82c"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/conjGrad.m",
+      "bytes": 1845,
+      "sha256": "43a16118406e667e06a5db0eaa512f256a9ad790da40ab67a21adbcc617369d6"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/dampedUpdate.m",
+      "bytes": 995,
+      "sha256": "0cce160728d3b7ca496868f642c9c6e5729c6ebaeca956e3386fdb7f2fec2330"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/example_minFunc.m",
+      "bytes": 2421,
+      "sha256": "4c00025ad7507f9f646760f2f3f9c2f4e358249e79b983ef8a1413c5f9bd2f10"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/example_minFunc_LR.m",
+      "bytes": 1604,
+      "sha256": "5dcae2998b551c87330800847eb6ed41ce534a36a453eb7eca3ee1637ea3c011"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/isLegal.m",
+      "bytes": 107,
+      "sha256": "04d648043ce5ffeb9075c07eaf9037b69728e815591e8d6971f18975a7b463a8"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgs.m",
+      "bytes": 924,
+      "sha256": "381cb5116efd0515b8fcbf7b8a10d2ff2a4667e884f030a5c3547a5efb8c284d"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgsC.c",
+      "bytes": 2408,
+      "sha256": "681cce5174e2ffcc49ed62dbea9ea4a20322dd9c4c6d3c1c110861dcc8457225"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgsC.mexa64",
+      "bytes": 7707,
+      "sha256": "4b81d92a8dfacc49e7cdfda0bb4b8fa8aec797f41fd43e043263cddf4806ffe3"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgsC.mexglx",
+      "bytes": 7733,
+      "sha256": "45926037ed55b600eceed5f0a4bd30add2d699bfb2c08904e622319dadb373ef"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgsC.mexmac",
+      "bytes": 9500,
+      "sha256": "74a9c0dcaf77ff9b210983045fc404d8dfdea397e9329d7673f6f84e04b4cf78"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgsC.mexmaci",
+      "bytes": 12660,
+      "sha256": "5304a275d0fd03c7c99bf0724fca53e0301eb760fb15fdc4ea5f21e5555d2c9d"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgsC.mexmaci64",
+      "bytes": 8800,
+      "sha256": "76c6cd591a4a08556cf94b4689071c6f59112b2e70121f3200bcfe8b577e8a8e"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgsC.mexw32",
+      "bytes": 7168,
+      "sha256": "b4742ecb8833e4223582a0391836cfaebced76f6384420c57fd9c71f3907bf58"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgsC.mexw64",
+      "bytes": 9728,
+      "sha256": "717d24830d194d745b992bcc475eda583b1d09f94607c25f4add31707dd8f3b9"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/lbfgsUpdate.m",
+      "bytes": 614,
+      "sha256": "d5339f0264850be47ce1a9bddca696e8b45d07df3478be44cae1b7a7186e09e4"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/LogisticDiagPrecond.m",
+      "bytes": 417,
+      "sha256": "07f958e11d826cdc2854c26dab19d6eb880a50edf002f6b2cbe879464fb7ba55"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/LogisticHv.m",
+      "bytes": 216,
+      "sha256": "ab173d45e98b5e93fe227ed25a7358cf1b799dba946e697f4fedcb011dc867d8"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/LogisticLoss.m",
+      "bytes": 669,
+      "sha256": "631ebc2c479e3bd1840cfc6cc58f1521b6b16e909fa5894a9a1377c37f06b610"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/mexutil.c",
+      "bytes": 1154,
+      "sha256": "233eff15817d04caf8c549c66e4820c9664cbf0269e78098f1aa9b3c420b9c60"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/mexutil.h",
+      "bytes": 317,
+      "sha256": "b90842b8b8ea94c678ae15ca512c4ab6ecea1627c4abb01cb3421461948b4f1d"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/mylogsumexp.m",
+      "bytes": 227,
+      "sha256": "df921395d11a595d2c482eb20f41b96f0fd8aa8cc011d2eef1c26c7ded04589b"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/repmatC.c",
+      "bytes": 3965,
+      "sha256": "77b6f884a354e926379d2f1ee640c6df81b42681979c6359cee8a06897f5c761"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/repmatC.dll",
+      "bytes": 7680,
+      "sha256": "274ba91cccf54d6e145022d0214d84522367787593ba6aabf7b1deef7d325636"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/repmatC.mexglx",
+      "bytes": 20682,
+      "sha256": "d10591090a930f38178445a02e9fd23975e7fe8646e83652711a6c33e57632c0"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/logistic/repmatC.mexmac",
+      "bytes": 10000,
+      "sha256": "305c631ad4386cf8e04e1781157cc16edcfa5ecc0a98031fbb1f6ab47d858d22"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/mchol.m",
+      "bytes": 1287,
+      "sha256": "1c6671d92bd4508d3adefd3ff10d3adf975a5d5cf2d2abe573fdab87f199f289"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/mcholC.c",
+      "bytes": 4190,
+      "sha256": "35630fea3ac472cbbc5b41cf3536b8053df8d83d8f1b26ea0766e86e42067e50"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/mcholC.mexmaci64",
+      "bytes": 13184,
+      "sha256": "7fd5029c5bf0ac7547d261a48664cf0c918f2d4890ca32a7c0deee84bb9df32d"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/mcholC.mexw32",
+      "bytes": 8192,
+      "sha256": "e20dc94485f5d5e461d7ec5b462901439bae2aaad924021e8d632f9294cc1b27"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/mcholC.mexw64",
+      "bytes": 12288,
+      "sha256": "22b4b08a30b13fb2992f6ccc02bd5d71cec7a2684af4562257a8cac4a4664541"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/mcholinc.m",
+      "bytes": 564,
+      "sha256": "bf9ab889bbb7a6f1492e2b46ca940ed9b8f3451c4dd10df7dd50f909edbb0712"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/minFunc.m",
+      "bytes": 43054,
+      "sha256": "e0699afa82bb028b5bc45da14f841079dda9f62a03d0948f6bf47e952dbeaca2"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/minFunc_processInputOptions.m",
+      "bytes": 3704,
+      "sha256": "c94529f5f297bad5d26c4ada08fd4199d5162474e18baa6083eb1c63e7a29d12"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/polyinterp.m",
+      "bytes": 4217,
+      "sha256": "9f2213bae9258b5cd2021ba6e5c24f5e9cb28ae7762757d6f9dfeb883ad0b94d"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/precondDiag.m",
+      "bytes": 42,
+      "sha256": "2ded272fc251499730fc45cdf57bad5c269783e775b96bab1e602ea5bb8c0274"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/precondTriu.m",
+      "bytes": 51,
+      "sha256": "9a654fb96c4ffbb367e0e60043e616b8e0df03a82637f8ad0a66fc5b47f85e6e"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/precondTriuDiag.m",
+      "bytes": 60,
+      "sha256": "02348c5c37329862b164c1354aa2c4c7c33ba6964163a1135ae5fe80adf4215c"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/rosenbrock.m",
+      "bytes": 1074,
+      "sha256": "e4bcd7e88f3a3b2f0cd5145a81fe195a36da7327812a9ffbbeb96a04c21fe783"
+    },
+    {
+      "path": "dependence/matlabserver_r1/minFunc/taylorModel.m",
+      "bytes": 677,
+      "sha256": "231c624390fabd9abc0e9a1f482bddf3ec43299106530941eb05b35562730925"
+    },
+    {
+      "path": "dependence/matlabserver_r1/serverRef.m",
+      "bytes": 1759,
+      "sha256": "dfbaf6a3f06b96e065f8a2de8bb11a6e83b2ae692fb83421d9b6d809a9af4faf"
+    },
+    {
+      "path": "dependence/matlabserver_r1/setup_paths.m",
+      "bytes": 683,
+      "sha256": "b004ddf2f5556a4d8d6a57fcb23a503a990026fee5a7e750084d70c3c8fb2969"
+    },
+    {
+      "path": "dependence/matlabserver_r1/slaveRandSeed.m",
+      "bytes": 182,
+      "sha256": "28467c6246c9e6ef16d745ffed768cd11eccdc84b73325d6454d80aa7cd122bb"
+    },
+    {
+      "path": "dependence/matlabserver_r1/slaveRef.m",
+      "bytes": 1428,
+      "sha256": "e43ec7327573d14902b9bb1a6ab96aa93088109e2c6ea0cfd34d65af96d94f9d"
+    },
+    {
+      "path": "dependence/matlabserver_r1/slaveRefDelete.m",
+      "bytes": 361,
+      "sha256": "0bb0b372136220a7d480c775a0537bf93c35b30877087c7175f9bc3d9f8109a4"
+    },
+    {
+      "path": "dependence/matlabserver_r1/slaveRun.m",
+      "bytes": 844,
+      "sha256": "33a7244afe0687d695154f0827cfaceb5b6714f4022a7f32f574aa17c6f01f55"
+    },
+    {
+      "path": "dependence/matlabserver_r1/slaveRun.sh",
+      "bytes": 2034,
+      "sha256": "8bfdfaabc90865067fcc4269ec06346c74f8152fd457828c4bdbca5bcf5fcebb"
+    },
+    {
+      "path": "dependence/matlabserver_r1/softmax/slaveSoftmaxLoss.m",
+      "bytes": 576,
+      "sha256": "7c2828baace0b94eed88b9daffde46d84791ffc7abf5e829953d5e9c0b57cd4d"
+    },
+    {
+      "path": "dependence/matlabserver_r1/softmax/softmaxLoss.m",
+      "bytes": 805,
+      "sha256": "cb43802b14fb18c3712aafb954f8e7dfa6d0782c8dbeb4b9ea20ec3626fcfc5d"
+    },
+    {
+      "path": "dependence/minFunc_2012/autoDif/autoGrad.m",
+      "bytes": 1319,
+      "sha256": "d3e282bfe9948219e01cc1dd821f5bb30f2c4cc52ad51ec4a1ce0ac5e882d745"
+    },
+    {
+      "path": "dependence/minFunc_2012/autoDif/autoHess.m",
+      "bytes": 1184,
+      "sha256": "6fb98f79dbcc59f04ced3fb88ed0c506587a7b6b2331ca9dfb4a7868ac10c2fe"
+    },
+    {
+      "path": "dependence/minFunc_2012/autoDif/autoHv.m",
+      "bytes": 371,
+      "sha256": "e95eb4590919c6f8ff031585abbfecd821b0ccecbbb93169c210415cd1e7db8b"
+    },
+    {
+      "path": "dependence/minFunc_2012/autoDif/autoTensor.m",
+      "bytes": 1338,
+      "sha256": "4f9b8bb4630e3c65d814d08af87e47ee263ef410100700230f6ff9fc140dbdc1"
+    },
+    {
+      "path": "dependence/minFunc_2012/autoDif/derivativeCheck.m",
+      "bytes": 1034,
+      "sha256": "4a4f9ee1f6e9b056476a0e1a9fba6a1fcc35f494bba683b2f5820fb1bbe88e20"
+    },
+    {
+      "path": "dependence/minFunc_2012/autoDif/fastDerivativeCheck.m",
+      "bytes": 1704,
+      "sha256": "f1b0aaaa47f266f51bc15a9b74bfd69d70924a5fe870b696eb897fbd2f5cde17"
+    },
+    {
+      "path": "dependence/minFunc_2012/example_derivativeCheck.m",
+      "bytes": 1392,
+      "sha256": "0e9992db7f06d4ccf2006fad8ddc0b7f3febe4fd8c98c759c16bdbf84a196f57"
+    },
+    {
+      "path": "dependence/minFunc_2012/example_minFunc.m",
+      "bytes": 2421,
+      "sha256": "4c00025ad7507f9f646760f2f3f9c2f4e358249e79b983ef8a1413c5f9bd2f10"
+    },
+    {
+      "path": "dependence/minFunc_2012/logisticExample/LogisticDiagPrecond.m",
+      "bytes": 417,
+      "sha256": "07f958e11d826cdc2854c26dab19d6eb880a50edf002f6b2cbe879464fb7ba55"
+    },
+    {
+      "path": "dependence/minFunc_2012/logisticExample/LogisticHv.m",
+      "bytes": 216,
+      "sha256": "ab173d45e98b5e93fe227ed25a7358cf1b799dba946e697f4fedcb011dc867d8"
+    },
+    {
+      "path": "dependence/minFunc_2012/logisticExample/LogisticLoss.m",
+      "bytes": 709,
+      "sha256": "fabf647237a71ad69c3d8690a366afed7a62ca5de9e8bca91aba2ae581d449ed"
+    },
+    {
+      "path": "dependence/minFunc_2012/logisticExample/example_minFunc_LR.m",
+      "bytes": 2449,
+      "sha256": "1d845fb0a5b7430e06dce7f4e10d365a12b0357914b7e91d6d547ab78bafdf37"
+    },
+    {
+      "path": "dependence/minFunc_2012/logisticExample/mylogsumexp.m",
+      "bytes": 228,
+      "sha256": "25d8e5650a771497fe088d027e5eed7afae75e000dae8e3fa9f3862497e165d6"
+    },
+    {
+      "path": "dependence/minFunc_2012/mexAll.m",
+      "bytes": 266,
+      "sha256": "3244cbb52a72685e7a92886f24563f391d911fc06bc0c2cbd9dad75831fb225e"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/ArmijoBacktrack.m",
+      "bytes": 4533,
+      "sha256": "8a7928cd9fb81ac20cbc9691bd52471e3a02601ac5d0a8f041f66986bf056884"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/WolfeLineSearch.m",
+      "bytes": 10590,
+      "sha256": "2be3ed4089f4f30d20334f700c36bac63a8b9b1f7c9574cafdcbad7a5a1ad2ca"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsAddC.mexa64",
+      "bytes": 8264,
+      "sha256": "84a067f2f2d53f3b11660e8feab2cf30ccfb058a573e5a336863e5c2e2fd7852"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsAddC.mexmaci64",
+      "bytes": 8800,
+      "sha256": "9403358583ecba85d44112fb26d8b1f04569487343366dc7257fbf9aa8aeb5f1"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsAddC.mexw64",
+      "bytes": 7168,
+      "sha256": "e85e85e4aacf8fef2615acfa6cad41fd5a0ba7ddcdfe8ebe2efafcdb2d0f781b"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsC.mexa64",
+      "bytes": 7707,
+      "sha256": "4b81d92a8dfacc49e7cdfda0bb4b8fa8aec797f41fd43e043263cddf4806ffe3"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsC.mexglx",
+      "bytes": 7733,
+      "sha256": "45926037ed55b600eceed5f0a4bd30add2d699bfb2c08904e622319dadb373ef"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsC.mexmac",
+      "bytes": 9500,
+      "sha256": "c707f6d253c17d5b6929a09dcf2ee014aead7f36242284293db6cfab2e013fe9"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsC.mexmaci",
+      "bytes": 12660,
+      "sha256": "5304a275d0fd03c7c99bf0724fca53e0301eb760fb15fdc4ea5f21e5555d2c9d"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsC.mexmaci64",
+      "bytes": 8800,
+      "sha256": "f244f607dd9a10ec6a039abb0400a6e6cf8b4756969186680457ebd9f5cf12fe"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsC.mexw32",
+      "bytes": 7168,
+      "sha256": "b4742ecb8833e4223582a0391836cfaebced76f6384420c57fd9c71f3907bf58"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsC.mexw64",
+      "bytes": 9728,
+      "sha256": "717d24830d194d745b992bcc475eda583b1d09f94607c25f4add31707dd8f3b9"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsProdC.mexa64",
+      "bytes": 12498,
+      "sha256": "fb9efe1714914014389a7eb6b1002dff7edc82eef8a241655e826463141decec"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsProdC.mexmaci64",
+      "bytes": 8992,
+      "sha256": "7ddffeb6e45788df7d0fd6ab7d9268faba54d516dcdcbac3a1da9dea29107bcd"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/lbfgsProdC.mexw64",
+      "bytes": 10752,
+      "sha256": "307e0ee2b12dec6ff2f39aaf2a263f77763a2b253393746bd856e16bb8239865"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/mcholC.mexa64",
+      "bytes": 12701,
+      "sha256": "23402b4c57e0bc6afccbc46288cb31f0cc39f92292a02a5ec6fc0f5a33f0317b"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/mcholC.mexglx",
+      "bytes": 13046,
+      "sha256": "0df138330bd0c812439421b54584aad5945c08d20c80c73a87bc5ae9144710f1"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/mcholC.mexmac",
+      "bytes": 9936,
+      "sha256": "51d1bc9458cdf57ff1278dd4179778efe9bd76adc6a218dec4208c4baee36cd1"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/mcholC.mexmaci64",
+      "bytes": 13184,
+      "sha256": "4f0251fbee71220e8547249c8513ed25418b74b24a05e5600c0883c1c7d3afc5"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/mcholC.mexw32",
+      "bytes": 8192,
+      "sha256": "e20dc94485f5d5e461d7ec5b462901439bae2aaad924021e8d632f9294cc1b27"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/compiled/mcholC.mexw64",
+      "bytes": 12288,
+      "sha256": "22b4b08a30b13fb2992f6ccc02bd5d71cec7a2684af4562257a8cac4a4664541"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/conjGrad.m",
+      "bytes": 1886,
+      "sha256": "3c713bc954d169d439b9cc0cccead9b6c22f7a23f0ccfbdc7953842423189a92"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/dampedUpdate.m",
+      "bytes": 995,
+      "sha256": "0cce160728d3b7ca496868f642c9c6e5729c6ebaeca956e3386fdb7f2fec2330"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/isLegal.m",
+      "bytes": 107,
+      "sha256": "04d648043ce5ffeb9075c07eaf9037b69728e815591e8d6971f18975a7b463a8"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/lbfgs.m",
+      "bytes": 924,
+      "sha256": "381cb5116efd0515b8fcbf7b8a10d2ff2a4667e884f030a5c3547a5efb8c284d"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/lbfgsAdd.m",
+      "bytes": 679,
+      "sha256": "8155d09d3c3d071e0432d5f291f85bf4944c3aa412816b247d4b5d626332ed7f"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/lbfgsProd.m",
+      "bytes": 696,
+      "sha256": "b47c103bdf4977c4e4bcf0a54e41e1228bec1acb572476137d9c667d1f7e85c7"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/lbfgsUpdate.m",
+      "bytes": 614,
+      "sha256": "d5339f0264850be47ce1a9bddca696e8b45d07df3478be44cae1b7a7186e09e4"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/mchol.m",
+      "bytes": 1308,
+      "sha256": "88c218927c608c87ada122d2d553ca916acb8c5194cb2953ea26e31076e321d3"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/mcholinc.m",
+      "bytes": 564,
+      "sha256": "bf9ab889bbb7a6f1492e2b46ca940ed9b8f3451c4dd10df7dd50f909edbb0712"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/mex/lbfgsAddC.c",
+      "bytes": 802,
+      "sha256": "a97f4853e7c07bf9ae61bb158752932e7f5ab7176f7a46572cf006ced1efbc51"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/mex/lbfgsC.c",
+      "bytes": 2408,
+      "sha256": "681cce5174e2ffcc49ed62dbea9ea4a20322dd9c4c6d3c1c110861dcc8457225"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/mex/lbfgsProdC.c",
+      "bytes": 2285,
+      "sha256": "4332f0d9d8a164a13aa343bde3f1e6670cc3f98e6eef0f6ec1b41c362332e53d"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/mex/mcholC.c",
+      "bytes": 4192,
+      "sha256": "0ecc65cc8d34bc54baf46c82b078a70ba34e660407c136d020b5dd8a68665780"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/minFunc.m",
+      "bytes": 42735,
+      "sha256": "a68a5598faa4550d9f87ffbf107fd0f192934393058627bbae35fd33b0a2df2c"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/minFunc_processInputOptions.m",
+      "bytes": 4103,
+      "sha256": "6e28a49022c0d7b68ac61192ea4c0fdc36703ff2913cd5b260a24cbc881eaf87"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/polyinterp.m",
+      "bytes": 4158,
+      "sha256": "98a268c7c15f27bb44c272cfbfc2f77476a336b1dfb89d5d1d298ea824730f15"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/precondDiag.m",
+      "bytes": 42,
+      "sha256": "2ded272fc251499730fc45cdf57bad5c269783e775b96bab1e602ea5bb8c0274"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/precondTriu.m",
+      "bytes": 51,
+      "sha256": "9a654fb96c4ffbb367e0e60043e616b8e0df03a82637f8ad0a66fc5b47f85e6e"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/precondTriuDiag.m",
+      "bytes": 60,
+      "sha256": "02348c5c37329862b164c1354aa2c4c7c33ba6964163a1135ae5fe80adf4215c"
+    },
+    {
+      "path": "dependence/minFunc_2012/minFunc/taylorModel.m",
+      "bytes": 677,
+      "sha256": "231c624390fabd9abc0e9a1f482bddf3ec43299106530941eb05b35562730925"
+    },
+    {
+      "path": "gputype.m",
+      "bytes": 911,
+      "sha256": "2dbf882c066a0498ba17adae6c94ce0caaf20b68d605b0be95ec5c86e03b22b6"
+    },
+    {
+      "path": "netInit.m",
+      "bytes": 2859,
+      "sha256": "6a0b9c849f1da54fd7ecdf395c0d6a71e77f1edae0ddfe22120bf16932a395ef"
+    },
+    {
+      "path": "runClient.m",
+      "bytes": 82,
+      "sha256": "799e149ba15ada5bbecb1cddb748898bf508b446a2f70485d011ef4040f4f512"
+    },
+    {
+      "path": "server_batch_cell_lstm.m",
+      "bytes": 178,
+      "sha256": "903a47aa7863b47320679eb4b0da79e30aeb181559d701bad85cfc71d9a90e47"
+    },
+    {
+      "path": "testmodel.m",
+      "bytes": 7290,
+      "sha256": "238dd79c190e8ec053e495ab021be429852cfebb46ec6d94cd2971737d548bba"
+    }
+  ]
+}

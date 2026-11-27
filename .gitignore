@@ -1,0 +1,12 @@
+# Local credentials and editor/runtime caches
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+__pycache__/
+*.asv
+*.m~
+Thumbs.db
+.DS_Store

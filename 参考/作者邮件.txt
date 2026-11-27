@@ -1,0 +1,57 @@
+Dear Weicheng
+
+Thank you for your interest in our work and for your careful question. I am happy to clarify these two points.
+
+Regarding the SOH target, we used the nominal or rated capacity of each dataset as the denominator. We did not use another reference capacity, such as the initial measured capacity of each individual cell. The rated capacities are 2.0 Ah for NASA, 1.1 Ah for CALCE, and 24 Ah for Tsinghua. This is consistent with the End-of-Life definitions in these datasets. For example, for CALCE, End-of-Life is defined as 70% capacity retention, which corresponds to 0.77 Ah.
+
+Regarding the 60%/20%/20% split and the first 20% raw training subset, these are not two separate experimental settings. They describe two levels of the same small-sample evaluation protocol.
+
+The 60%/20%/20% split is defined over the target battery’s full available life. Chronologically, the first 60% is the training interval, the next 20% is the validation set, and the final 20% is the test set for the final SOH estimation model.
+
+Within that protocol, the real training data actually used before augmentation is only the first 20% of the target battery’s total cycle life. This is intended to simulate a practical BMS scenario where only limited early-life operational data are available. The real cycles between 20% and 60% of total life are therefore not used for training in the small-sample experiments. They are held out so that the evaluation remains a genuine early-life and small-sample setting.
+
+The SCF-GAN is trained only on source batteries that provide complete charging data over the full voltage range. No target-battery validation or test data are used for GAN training. The trained SCF-GAN is then conditioned on target-battery information, such as battery type, cycle index, and charging voltage window, and generates five synthetic health-feature datasets. These synthetic data are combined with the first 20% real target training subset to train the subsequent SOH estimation model.
+
+Therefore, for a target battery, the data usage is as follows:
+
+SCF-GAN training: source batteries only, using complete charging data over the full voltage range.
+
+Target battery training: the first 20% of total cycle life as real data, plus SCF-GAN-generated synthetic data.
+
+Target battery validation: real data from 60% to 80% of total cycle life, with no synthetic samples.
+
+Target battery test: real data from 80% to 100% of total cycle life, with no synthetic samples.
+
+Real cycles between 20% and 60% of total life: not used for training in these small-sample experiments.
+
+In other words, the 60%/20%/20% split defines the overall evaluation protocol, while the first 20% of total life is the real training subset actually used for SCF-GAN-based augmentation within that protocol. The augmentation is applied only to the training data, and validation and test data remain entirely real.
+
+Thank you again for your interest in our work.
+
+Best regards,
+
+
+	
+Simin Peng Ph.D
+Professor/IEEE Senior Member
+Yancheng Institute of Technology, CN
+siminpeng@ycit.edu.cn
+---- Replied Message ----
+From	4ReaLfr<wacenhong@gmail.com>
+Date	9/11/2026 20:26
+To	<siminpeng@ycit.edu.cn>
+Subject	Clarification on reproduction protocol for Energy 342 (2026) 139463
+Dear Prof. Peng,
+
+I am currently conducting a strict academic reproduction of your paper, “Data-augmented SOH estimation for lithium-ion batteries under small-sample conditions: A hybrid STL-transformer-TimesNet approach” (Energy 342, 2026, 139463; DOI: 10.1016/j.energy.2025.139463).
+
+I would be very grateful for clarification on two protocol details:
+
+For the SOH target used in the experiments, is the denominator the nominal/rated capacity listed for each dataset (e.g., 2.0 Ah for NASA and 1.1 Ah for CALCE), or is another reference capacity used?
+
+Section 4 states that the available target-battery cycles are chronologically split 60%/20%/20% into training/validation/test sets, while Section 4.2 states that the original target training set uses the first 20% of total cycle life before SCF-GAN augmentation. Are these two descriptions nested within one protocol, or do they refer to separate experimental settings? If possible, could you clarify which target cycles are used for training, validation, testing, and augmentation?
+
+Thank you very much for your time. This clarification will help me reproduce the methodology faithfully.
+
+Best regards,
+Weicheng Hong

@@ -1,0 +1,187 @@
+{
+  "repository": "https://github.com/Yisikanadai/TAEA",
+  "archive_git_comment": "c236646ee4b6b3e9b5edbe3d19a26504db787d2f",
+  "archive_sha256": "9a7779da914a3e5ac8d55c296d9442e0e56c6509fdc3abd93b020baba21f6b96",
+  "files": [
+    {
+      "file": "README.md",
+      "sha256": "e0d674a8730d7c00d86ae423ed82bd56dd22615ba2cc518972530dc151f8f175"
+    },
+    {
+      "file": "scripts/train_rl_demo.m",
+      "sha256": "133ad438fbb657d90d0945e2d4e70d4e8ac0c5f8ac1027fd9e6bd955cde45826"
+    },
+    {
+      "file": "scripts/train_trans_aco_demo.m",
+      "sha256": "e71fbf26a094b6f0770d6b58284de55fcb4a2fac2bfc5c49026a55340450cc5b"
+    },
+    {
+      "file": "scripts/train_trans_seq_demo.m",
+      "sha256": "695bbc065203381f3d1fe54a38ec8a45bde688ff902e146cb94ee85c887d81b2"
+    },
+    {
+      "file": "src/trans/Transformer_aco_LDOA.m",
+      "sha256": "72c3ba9e08c4ed6ebb6e51063351481619fee6e215fc41d3a5e550e2d7def77f"
+    },
+    {
+      "file": "src/trans/Transformer_aco_reduction.m",
+      "sha256": "234cbca4acc91f3d7630182f1f9b57a16d2185c2f435519d145c46f0d3a76ff2"
+    },
+    {
+      "file": "src/trans/Transformer_aco_rise.m",
+      "sha256": "842cb40d872c2ca02cef7c7fb0b854f251e7e155e84f3501574281a79db8a775"
+    },
+    {
+      "file": "src/trans/Transformer_seq_LDOA.m",
+      "sha256": "b0fe901da9656723f949d199798d5c856e7d7b141e83b8bfc0d4b01e7a13844e"
+    },
+    {
+      "file": "src/trans/Transformer_seq_reduction.m",
+      "sha256": "acdb1aa9a4a99e5c2f928f13cc825fe8b67a0e4318454471ef0779aab9f10fe7"
+    },
+    {
+      "file": "src/trans/Transformer_seq_rise.m",
+      "sha256": "e04760bc0cfeed26464d7cce4e600f8c7a92ec8e92ad439f4609d191309d1f8a"
+    },
+    {
+      "file": "src/trans/cosine_similarity.m",
+      "sha256": "2f737634d10282f5298f401fc8cf6351a1bba3834e382fe74263767de8771274"
+    },
+    {
+      "file": "src/trans/insert_aco.m",
+      "sha256": "1b3a9a83c2552d41226cf25696b9ac788bf34512cc6024ae795920f1de2bd443"
+    },
+    {
+      "file": "src/trans/insert_seq.m",
+      "sha256": "5e61c69129829645396329dafcd7bcb0d817c756ab87c6645d2a25a24a8cbbf0"
+    },
+    {
+      "file": "src/trans/modelEncoder1.m",
+      "sha256": "fe3ac0262e555e0246a3020b7e4f6199b31bb41c468f04cedbd805af32887571"
+    },
+    {
+      "file": "src/trans/mutate_aco.m",
+      "sha256": "8b2a38ef9c0ef10c2c98ac395deb4867fab22625bf5b3ef2e8662dcf141a1279"
+    },
+    {
+      "file": "src/trans/swapsol_aco.m",
+      "sha256": "85d4a46adba475cd9422022a0293a8de62c12764d6e582cd5372d1f166db2962"
+    },
+    {
+      "file": "src/trans/swapsol_seq.m",
+      "sha256": "004b489ba4652d6f603b3c33daf19efbb967b60806cbe9f89c342bf27f772f60"
+    },
+    {
+      "file": "training/trans/DecoderAttention.m",
+      "sha256": "3f47844fa31992d726e442d53c1cefce88c7f6c33f01d30a3867e4177fd7d7cc"
+    },
+    {
+      "file": "training/trans/EncoderDecoderAttention.m",
+      "sha256": "1924be53d9dd905d64648927a1904241683f30166d6b44e3436c59ca63a482f6"
+    },
+    {
+      "file": "training/trans/LayerNorm.m",
+      "sha256": "d888aebd9fdbb4c3be69fcb53ae3d157dff8281ef1c9b1476106d77b11cfdab2"
+    },
+    {
+      "file": "training/trans/MultiHeadAttention.m",
+      "sha256": "ae361fda91b9d0a3785db5d2dfe8912d3e7ec4c9524db09109643a294f2f985e"
+    },
+    {
+      "file": "training/trans/PositionwiseFeedForward.m",
+      "sha256": "5e16eaa7e573449b07bcac715c346c96f01f637e20374afe0ae840870d320e0e"
+    },
+    {
+      "file": "training/trans/PositionwiseFeedForward2.m",
+      "sha256": "ce778279135730aa3662372d458a814b8df1517b7afccc66def5a720bfcfd2c2"
+    },
+    {
+      "file": "training/trans/activationFunction.m",
+      "sha256": "9c5148d3687737c1043d200a7da2b77fbacf2511e46955b2d2cab8dbe8406a44"
+    },
+    {
+      "file": "training/trans/addPositionalEncoding2.m",
+      "sha256": "750f13c2f5ca4a59598a7ce92be07cb140da7e3e496d9b4bec6a43be203128b2"
+    },
+    {
+      "file": "training/trans/cellToTrainingArrays.m",
+      "sha256": "9626bceba3e96e04d8bdaf4ebb9ca0da25ed71422d7d7bfebd35c79ac30ab501"
+    },
+    {
+      "file": "training/trans/crossEntropyLoss.m",
+      "sha256": "e4f78db8c8c1d3b175d91123a07d0a5ff9a8f193c411667ef95babe5f63fc004"
+    },
+    {
+      "file": "training/trans/dropout1.m",
+      "sha256": "1fc68ad9bbfebb3db2e16595dd3fdacf44500f67fecffba55d62791a3c059975"
+    },
+    {
+      "file": "training/trans/embedSequences.m",
+      "sha256": "83295be7cab895964c2c91241c6f51e3c72693a5a16cce4d48a73571a1abb7bd"
+    },
+    {
+      "file": "training/trans/erf_approx.m",
+      "sha256": "0790e949b715f36cdc94cef080ff3726639f2c50b177a50954be7186fad568a8"
+    },
+    {
+      "file": "training/trans/forwardAndLoss.m",
+      "sha256": "ca270bca02d6914a83ae6eb33b490eb5f756d51fec86ec8e1238f8551b21269e"
+    },
+    {
+      "file": "training/trans/get_pad_mask.m",
+      "sha256": "688f0a7e717ec531fc61beafbf04cff36ec8fa940209a6d7b2a8fed7368be774"
+    },
+    {
+      "file": "training/trans/get_subsequent_mask.m",
+      "sha256": "f76167281696466e0fd2651e251f0e04ad7e7c3f311b3b98595fd49f0a3cc7d6"
+    },
+    {
+      "file": "training/trans/initAdam.m",
+      "sha256": "777ae5bb1a688599c6375025a16a2fd392206539cebc448d06e273f26e117955"
+    },
+    {
+      "file": "training/trans/initializeHe.m",
+      "sha256": "dfff120bb1e66e4f892c4eba96504520b75fcb543cc49b25f657161a796969ab"
+    },
+    {
+      "file": "training/trans/modelDecoder1.m",
+      "sha256": "9ff1bcc41ec55bca84aeb1854d33f8e3a793444d4afc50de9228f66ecc425c3c"
+    },
+    {
+      "file": "training/trans/noam_scheme.m",
+      "sha256": "6d6ab1ce7dcf94e26a15a9f4e8486e0950b16b57bff2135fcd0820192df3d497"
+    },
+    {
+      "file": "training/trans/padSequence.m",
+      "sha256": "1fbf91d12fe9de096ee9c0af9b037d2f18153c31bc772839ae9f385c6ffc9f40"
+    },
+    {
+      "file": "training/trans/prepareInputsTargets.m",
+      "sha256": "e3db22eb61fcacfbe316055e717fad82abcaf9628860bb44c514f2c3bfd0e484"
+    },
+    {
+      "file": "training/trans/preprocessSeqTrain.m",
+      "sha256": "01a9e72ff7533420bb76e31436f2e1d7b1d1fb556c3cd93624ea1f7dd778a519"
+    },
+    {
+      "file": "training/trans/stable_softmax.m",
+      "sha256": "d6eaf4b7d43c126456825391024f03e59baf7df1790281b618b84163e61162d0"
+    },
+    {
+      "file": "training/trans/transformerEncoderLayer.m",
+      "sha256": "96d74c0ecd5b9f6efc04c697a89bb83d83e40b3aee8d1a585f9c6b30304822fc"
+    },
+    {
+      "file": "training/trans/transformer_forward.m",
+      "sha256": "bcea5b9fc6128067e127c50e9d237e606c4e53bc8db79a8acc45088f16ce255a"
+    },
+    {
+      "file": "training/trans/updateParameters.m",
+      "sha256": "0137e53ed6b7f7d46d3b96761fc238733fe566821db60b86f4e5b48e2ed92382"
+    },
+    {
+      "file": "training/trans/xavierInit.m",
+      "sha256": "95c3123edb88b68a813a0dfff6d5e1cec1f19048171730dc3371d000b8497310"
+    }
+  ]
+}

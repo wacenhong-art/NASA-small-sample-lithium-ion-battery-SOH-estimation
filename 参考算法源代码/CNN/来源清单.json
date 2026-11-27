@@ -1,0 +1,72 @@
+{
+  "repository": "https://github.com/BatICM/battery-health-evaluation",
+  "commit": "b74627e3b7b49baa7e1d2527695edbbcc32b9fe8",
+  "retrieved": "2026-11-26",
+  "archive_url": "https://codeload.github.com/BatICM/battery-health-evaluation/zip/b74627e3b7b49baa7e1d2527695edbbcc32b9fe8",
+  "excluded": [
+    ".svn metadata",
+    "editor backup files ending ~"
+  ],
+  "files": [
+    {
+      "path": "Init_HNEI.m",
+      "bytes": 379,
+      "sha256": "c5e56646bab140a27915bf34626c37cd6a716c144f0a0230a2d677432c26ac1b"
+    },
+    {
+      "path": "Init_LFP.m",
+      "bytes": 377,
+      "sha256": "8bf524060c47386a5ce9f58c39a2b74df41810f5ec10e20a8d12196883d8b408"
+    },
+    {
+      "path": "Init_NCA.m",
+      "bytes": 377,
+      "sha256": "cd2b3861fdd4530aa20c3d8f462f9a336282cdd8c176673778a641c4df7d7c27"
+    },
+    {
+      "path": "Init_NMC.m",
+      "bytes": 377,
+      "sha256": "431ec589ffcf7a3d96348785e5bf33f3525769fb65e104552579ee9a6cc5baaf"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1069,
+      "sha256": "124ab8d05c9070d16bbd6a2f22c6101ec00a6ccfa42e16dfd06219009686a34e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2017,
+      "sha256": "1417b43b1842a3df4cc08ebbdf4cc26fb1b59eb4b43d2d593fc9a790fee73562"
+    },
+    {
+      "path": "correlation_analysis_12seg.m",
+      "bytes": 3702,
+      "sha256": "15cc942669cb33753f4d8f4bcf393674bf97787ac4dca351862fb90d355b2e32"
+    },
+    {
+      "path": "correlation_analysis_diff_seg.m",
+      "bytes": 3037,
+      "sha256": "859561bf4699831d4b37465aeaabf62425ab3a236b61184ff4f968d73fbf31b2"
+    },
+    {
+      "path": "extract_data.m",
+      "bytes": 3739,
+      "sha256": "8b243a2d52968098130c217e6b5673ea337796bb2e0e144896c13f64e0d6739f"
+    },
+    {
+      "path": "soh_DCNN.m",
+      "bytes": 5100,
+      "sha256": "71c6ea2e3e2a27bd35394d5f1195003735cde6793bd35ed430debe5441140c86"
+    },
+    {
+      "path": "soh_MLR.m",
+      "bytes": 4817,
+      "sha256": "b4d922dbfc3c4be45d1dbc97708ef7d7bd73d745d7284fbc7fd6f2a83c2687cf"
+    },
+    {
+      "path": "soh_SGPR.m",
+      "bytes": 5975,
+      "sha256": "db11ca673cdc7a5f406a5a901f80846c9981045a29b63fc9d8a181b6e20807d2"
+    }
+  ]
+}

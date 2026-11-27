@@ -1,0 +1,127 @@
+{
+  "created": "2021-02-06T01:31:57.616071+00:00",
+  "modified": "2021-02-06T12:27:36.016651+00:00",
+  "id": 4511337,
+  "conceptrecid": "3932387",
+  "doi": "10.5281/zenodo.4511337",
+  "conceptdoi": "10.5281/zenodo.3932387",
+  "doi_url": "https://doi.org/10.5281/zenodo.4511337",
+  "metadata": {
+    "title": "Dataset and scripts for manuscript \"Can machine learning extract the mechanisms controlling phytoplankton growth from large-scale observations? – A proof of concept study\"",
+    "doi": "10.5281/zenodo.4511337",
+    "publication_date": "2020-07-07",
+    "description": "<p>Zip file containing the scripts, functions, and source files&nbsp;for the manuscript titled &quot;Can machine learning extract the mechanisms controlling phytoplankton growth from large-scale observations? - A proof of concept study.&quot;&nbsp;</p>\n\n<p>These files may occasionally be updated to add annotations to the scripts to make them more user friendly and easier to follow.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Christopher Holder",
+        "affiliation": "Johns Hopkins University",
+        "orcid": "0000-0003-3321-5959"
+      },
+      {
+        "name": "Anand Gnanadesikan",
+        "affiliation": "Johns Hopkins University"
+      }
+    ],
+    "version": "2021_02_05",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "1069213",
+        "internal_id": "10.13039/100000001::1069213",
+        "funder": {
+          "name": "U.S. National Science Foundation",
+          "doi": "10.13039/100000001",
+          "acronym": "NSF"
+        },
+        "title": "IGERT: Water, Climate, and Health",
+        "program": "EHR/OAD"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "3932387"
+          }
+        }
+      ]
+    },
+    "notes": "This work was supported in part by the NSF Division of Ocean Sciences (Grant No. 1756568; \"Collaborative Research: Southern Ocean Convection in climate models: controls and Impacts\")"
+  },
+  "title": "Dataset and scripts for manuscript \"Can machine learning extract the mechanisms controlling phytoplankton growth from large-scale observations? – A proof of concept study\"",
+  "links": {
+    "self": "https://zenodo.org/api/records/4511337",
+    "self_html": "https://zenodo.org/records/4511337",
+    "preview_html": "https://zenodo.org/records/4511337?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.4511337",
+    "self_doi": "https://doi.org/10.5281/zenodo.4511337",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.4511337",
+    "reserve_doi": "https://zenodo.org/api/records/4511337/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/3932387",
+    "parent_html": "https://zenodo.org/records/3932387",
+    "parent_doi": "https://doi.org/10.5281/zenodo.3932387",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3932387",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:4511337/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:4511337/sequence/default",
+    "files": "https://zenodo.org/api/records/4511337/files",
+    "media_files": "https://zenodo.org/api/records/4511337/media-files",
+    "latest": "https://zenodo.org/api/records/4511337/versions/latest",
+    "latest_html": "https://zenodo.org/records/4511337/latest",
+    "versions": "https://zenodo.org/api/records/4511337/versions",
+    "draft": "https://zenodo.org/api/records/4511337/draft",
+    "access_links": "https://zenodo.org/api/records/4511337/access/links",
+    "access_grants": "https://zenodo.org/api/records/4511337/access/grants",
+    "access_users": "https://zenodo.org/api/records/4511337/access/users",
+    "access_request": "https://zenodo.org/api/records/4511337/access/request",
+    "access": "https://zenodo.org/api/records/4511337/access",
+    "communities": "https://zenodo.org/api/records/4511337/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/4511337/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/4511337/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/4511337/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/4511337/quota-increase",
+    "requests": "https://zenodo.org/api/records/4511337/requests"
+  },
+  "updated": "2021-02-06T12:27:36.016651+00:00",
+  "recid": "4511337",
+  "revision": 2,
+  "files": [
+    {
+      "id": "038ea297-55d0-4cd1-8ee8-3a5deb8931d8",
+      "key": "20210205_LinkingIntrinsicAndApparentRelationships.zip",
+      "size": 408647984,
+      "checksum": "md5:ca5cd438bb33be822b9b62b0fddf1735",
+      "links": {
+        "self": "https://zenodo.org/api/records/4511337/files/20210205_LinkingIntrinsicAndApparentRelationships.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "111415"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 68,
+    "unique_downloads": 66,
+    "views": 844,
+    "unique_views": 797,
+    "version_downloads": 45,
+    "version_unique_downloads": 43,
+    "version_unique_views": 459,
+    "version_views": 484
+  },
+  "state": "done",
+  "submitted": true
+}
