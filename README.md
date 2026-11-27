@@ -2,7 +2,7 @@
 
 ## 仓库介绍
 
-基于NASA锂离子电池老化数据，参考《Data-augmented SOH estimation for lithium-ion batteries under small-sample conditions》及中文译文，整理小样本SOH估计研究资料。包含HF1–HF3健康特征提取、预处理结果和六类算法参考源码，为研究GAN数据增强与STL、TimesNet、iTransformer融合建模提供基础。当前尚未完成论文完整模型复现。
+基于NASA锂离子电池老化数据，参考小样本SOH估计论文及中文译文，整理HF1–HF3健康特征提取、预处理结果和六类算法参考源码，为研究GAN数据增强与STL、TimesNet、iTransformer融合建模提供基础。当前尚未完成论文完整模型复现。
 
 ## 论文方法与当前进度
 
