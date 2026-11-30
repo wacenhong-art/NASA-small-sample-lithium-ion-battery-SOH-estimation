@@ -1,3 +1,109 @@
+# NASA 小样本电池 SOH 估计 / NASA Small-Sample Battery SOH Estimation
+
+基于 NASA 电池老化数据的 MATLAB 小样本 SOH 研究实现，结合充电健康特征、SCF-GAN 数据增强、STL、TimesNet/iTransformer 分量预测与注意力融合。附论文、作者邮件和六类第三方参考算法。
+
+A MATLAB small-sample SOH research implementation on NASA battery-aging data, combining charging health features, SCF-GAN augmentation, STL, TimesNet/iTransformer component forecasts and attention-based fusion. The archive includes a paper, author correspondence and six families of third-party reference algorithms.
+
+## 功能概览 / Features
+
+- 统一 `main.m` 提取 HF1–HF3，训练增强与分量模型，并输出融合预测和指标。 / A unified `main.m` extracts HF1–HF3, trains augmentation/component models and exports fused predictions and metrics.
+- 保存模型、合成轨迹、真实数据用途表、分量预测、权重及回归结果。 / Saves models, synthetic trajectories, real-data usage tables, component forecasts, weights and regression outputs.
+- 提供 SVR、GPR、RF、CNN、LSTM、Transformer 参考代码，保留来源与许可。 / Includes SVR, GPR, RF, CNN, LSTM and Transformer reference code with provenance and license records.
+
+## 内容依据 / Source of This Overview
+
+依据 `参考/` 的论文与作者邮件、`01/A····codes/main.m` 和已跟踪结果。算法资料是参考实现，不等于已统一适配并比较的论文基线。
+
+Based on the paper and author correspondence under `参考/`, the current MATLAB entry point and tracked results. Reference implementations are not automatically task-adapted or uniformly evaluated paper baselines.
+
+## 快速开始 / Quick Start
+
+```matlab
+run('01/A····codes/main.m');
+```
+
+训练需要 Deep Learning Toolbox，数据从项目相对路径定位。只重算已有最终预测指标时，先设置 `SOHEvaluationOnly=true`；此模式仍会改写结果文件。局部函数 `train_SCFGAN` 不可从命令行独立调用。
+
+Training requires Deep Learning Toolbox and locates data relative to the project. To recompute metrics from cached predictions, set `SOHEvaluationOnly=true` first; this mode still rewrites result files. The local function `train_SCFGAN` is not a standalone command-line function.
+
+## 结果与适用范围 / Results and Scope
+
+已跟踪 `SCFGAN_soh_*` 属于增强训练集拟合评价，不能作为独立测试精度或论文性能复现。HF 全寿命缩放是描述性预处理；正式训练的缩放边界另由训练代码处理。RMSE/MAE 比值与乘 100 后的百分点要区分，常规 MAPE 与公式 30 的口径分别保存。
+
+Tracked `SCFGAN_soh_*` outputs evaluate fits on augmented training data; they are not independent test accuracy or a reproduction of paper performance. Full-life HF scaling is descriptive, while training code handles its own fitting boundary. Distinguish ratio RMSE/MAE from percentage points and conventional MAPE from equation-30 MAPE.
+
+## 文件树与用途 / File Tree and Purpose
+
+自有源码和说明逐项列出；重复输出、数据与第三方源码按同类目录合并，并标出文件数量。历史输出不会因为出现在树中就成为当前有效结果。
+
+Project source and documentation are listed individually. Repeated outputs, datasets and upstream source trees are grouped with file counts. Listing historical outputs does not establish their current validity.
+
+```text
+./
+├── .gitignore  # Git 忽略规则 / Git ignore rules
+├── 01/  # 目录 / Directory
+│   ├── A····codes/  # 目录 / Directory
+│   │   └── main.m  # 健康特征到融合回归统一流程 / Unified health-feature-to-fusion regression pipeline
+│   └── B···results/  # 同类文件合并说明，共 20 个 / Grouped files: 20 (.csv, .mat)
+├── README.md  # 项目首页 / Project homepage
+├── 参考/  # 目录 / Directory
+│   ├── Data-augmented SOH estimation for lithium-ion batteries under.pdf  # 参考文档：Data-augmented SOH estimation for lithium-ion batteries under / Reference document: Data-augmented SOH estimation for lithium-ion batteries under
+│   ├── 作者邮件.txt  # 文本记录：作者邮件 / Text record: 作者邮件
+│   └── 小样本锂离子电池SOH估计_中文翻译.pdf  # 参考文档：小样本锂离子电池SOH估计_中文翻译 / Reference document: 小样本锂离子电池SOH估计_中文翻译
+├── 参考算法源代码/  # 目录 / Directory
+│   ├── CNN/  # 同类文件合并说明，共 14 个 / Grouped files: 14 (.json, .m, .md)
+│   ├── GPR/  # 同类文件合并说明，共 276 个 / Grouped files: 276 (.c, .cpp, .css, .f, .gif, .h, .html, .json, .m, .md, .mexa64, .mexglx, .mexmac, .mexmaci, .mexmaci64, .mexw32, .mexw64, .pdf, .png, .txt)
+│   ├── LSTM/  # 同类文件合并说明，共 154 个 / Grouped files: 154 (.c, .dll, .h, .json, .m, .md, .mexa64, .mexglx, .mexmac, .mexmaci, .mexmaci64, .mexw32, .mexw64, .sh, .txt)
+│   ├── README.md  # 项目首页 / Project homepage
+│   ├── RF/  # 同类文件合并说明，共 8 个 / Grouped files: 8 (.json, .m, .md)
+│   ├── SVR/  # 同类文件合并说明，共 232 个 / Grouped files: 232 (.c, .cpp, .def, .dll, .exe, .h, .html, .in, .jar, .java, .json, .m, .m4, .mat, .md, .mexw64, .py, .txt, .win, .yml)
+│   └── Transformer/  # 同类文件合并说明，共 47 个 / Grouped files: 47 (.json, .m, .md)
+└── 数据/  # 目录 / Directory
+    ├── 5. Battery Data Set/  # 同类文件合并说明，共 33 个 / Grouped files: 33 (.mat, .txt)
+    ├── B00018_feature.csv  # 表格数据或指标：B00018_feature / Tabular data or metrics: B00018_feature
+    ├── B0005_feature.csv  # 表格数据或指标：B0005_feature / Tabular data or metrics: B0005_feature
+    ├── B0006_feature.csv  # 表格数据或指标：B0006_feature / Tabular data or metrics: B0006_feature
+    ├── B0007_feature.csv  # 表格数据或指标：B0007_feature / Tabular data or metrics: B0007_feature
+    ├── B18Capacity.mat  # MATLAB 数据或结果 / MATLAB data or results
+    ├── B5Capacity.mat  # MATLAB 数据或结果 / MATLAB data or results
+    ├── B6Capacity.mat  # MATLAB 数据或结果 / MATLAB data or results
+    ├── B7Capacity.mat  # MATLAB 数据或结果 / MATLAB data or results
+    └── 提取特征/  # 同类文件合并说明，共 5 个 / Grouped files: 5 (.csv, .mat)
+```
+
+| 合并目录 / Group | 用途 / Purpose |
+| --- | --- |
+| `01/B···results/` (20) | 历史结果、配置、预测与图形；按相应运行清单解释，指标不跨协议混用。 / Archived results, configurations, predictions and figures; interpret with their run manifests and keep protocols distinct. |
+| `参考算法源代码/CNN/` (14) | 第三方参考算法，入口、来源及许可见该目录原说明。 / Upstream reference algorithms; see their original entry points, provenance and licenses. |
+| `参考算法源代码/GPR/` (276) | 第三方参考算法，入口、来源及许可见该目录原说明。 / Upstream reference algorithms; see their original entry points, provenance and licenses. |
+| `参考算法源代码/LSTM/` (154) | 第三方参考算法，入口、来源及许可见该目录原说明。 / Upstream reference algorithms; see their original entry points, provenance and licenses. |
+| `参考算法源代码/RF/` (8) | 第三方参考算法，入口、来源及许可见该目录原说明。 / Upstream reference algorithms; see their original entry points, provenance and licenses. |
+| `参考算法源代码/SVR/` (232) | 第三方参考算法，入口、来源及许可见该目录原说明。 / Upstream reference algorithms; see their original entry points, provenance and licenses. |
+| `参考算法源代码/Transformer/` (47) | 第三方参考算法，入口、来源及许可见该目录原说明。 / Upstream reference algorithms; see their original entry points, provenance and licenses. |
+| `数据/5. Battery Data Set/` (33) | 原始或预处理电池数据；具体电池和字段以原说明为准。 / Raw or processed battery data; consult original documentation for cells and fields. |
+| `数据/提取特征/` (5) | 原始或预处理电池数据；具体电池和字段以原说明为准。 / Raw or processed battery data; consult original documentation for cells and fields. |
+
+## 文档参考 / Documentation Reference
+
+信息组织参考 [thuml/Time-Series-Library](https://github.com/thuml/Time-Series-Library) 的用途、运行入口和文档导航方式；功能、参数与结果以本仓库为准。
+
+Documentation organization draws on [thuml/Time-Series-Library](https://github.com/thuml/Time-Series-Library) for purpose, entry points and navigation. Features, parameters and results are specific to this repository.
+
+## 本次更新 / This Update
+
+2026-11-30 10:29:18 UTC+08:00：仅更新 `README.md`，增加双语概述、当前文件树与用途、运行说明及结果边界。已核对跟踪文件和文档格式；未重新训练、编译、烧录或开展实物实验。
+
+2026-11-30 10:29:18 UTC+08:00: Updated only `README.md` with a bilingual overview, current file guide, usage and result boundaries. Tracked-file coverage and document formatting were checked; no training, compilation, flashing or hardware experiment was rerun.
+
+## 原始说明与历史记录 / Original Documentation and History
+
+以下完整保留原说明，包含历史参数、结果和更新记录。遇到旧路径或旧状态时，以本页当前概述、实际代码和项目治理文档为准。
+
+The original documentation is preserved below, including historical parameters, results and updates. For obsolete paths or states, consult the current overview, actual code and project governance documents.
+
+<details>
+<summary>展开原始说明（保留原文） / Expand original documentation (verbatim)</summary>
+
 # NASA小样本锂离子电池SOH估计
 
 ## 仓库介绍
@@ -75,3 +181,6 @@ run('01/A····codes/main.m');
 ```
 
 此模式读取已有 `SCFGAN_results.mat` 中的最终预测，更新 MAT 并导出指标，不重新训练。当前评价范围仍为增强训练集拟合结果，真实样本分组也不是独立验证或测试集。
+
+
+</details>
